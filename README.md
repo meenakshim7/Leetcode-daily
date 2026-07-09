@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Linked List
 |  |
 | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0206-reverse-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0328-odd-even-linked-list) |
 ## Hash Table
