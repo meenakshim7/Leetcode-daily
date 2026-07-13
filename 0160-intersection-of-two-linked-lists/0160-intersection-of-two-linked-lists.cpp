@@ -12,8 +12,8 @@ public:
         struct ListNode *lista = headA;
         struct ListNode *listb = headB;
         while(lista != listb) {
-            lista = (lista != NULL) ? lista->next : headB;
-            listb = (listb != NULL) ? listb->next : headA;
+            lista = (lista != nullptr) ? lista->next : headB;
+            listb = (listb != nullptr) ? listb->next : headA;
         }
         return lista;
     }
