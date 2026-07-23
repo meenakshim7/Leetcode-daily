@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0015-3sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0015-3sum) |
+| [0054-spiral-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0054-spiral-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meenakshim7/Leetcode-daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0219-contains-duplicate-ii) |
@@ -108,5 +109,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0054-spiral-matrix) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/meenakshim7/Leetcode-daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
