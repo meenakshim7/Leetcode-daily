@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0015-3sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/meenakshim7/Leetcode-daily/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/meenakshim7/Leetcode-daily/tree/master/0242-valid-anagram) |
@@ -68,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/meenakshim7/Leetcode-daily/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/meenakshim7/Leetcode-daily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
@@ -80,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0015-3sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/meenakshim7/Leetcode-daily/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meenakshim7/Leetcode-daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
