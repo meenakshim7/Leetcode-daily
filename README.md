@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0147-insertion-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/meenakshim7/Leetcode-daily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/meenakshim7/Leetcode-daily/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0206-reverse-linked-list) |
@@ -48,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/meenakshim7/Leetcode-daily/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/meenakshim7/Leetcode-daily/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/0389-find-the-difference) |
@@ -73,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0061-rotate-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/meenakshim7/Leetcode-daily/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0148-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/meenakshim7/Leetcode-daily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0234-palindrome-linked-list) |
@@ -140,9 +143,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
