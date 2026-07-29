@@ -120,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/meenakshim7/Leetcode-daily/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/meenakshim7/Leetcode-daily/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0234-palindrome-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Math
@@ -202,4 +203,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/meenakshim7/Leetcode-daily/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/meenakshim7/Leetcode-daily/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/meenakshim7/Leetcode-daily/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
