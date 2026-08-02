@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0219-contains-duplicate-ii) |
 | [0287-find-the-duplicate-number](https://github.com/meenakshim7/Leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -118,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meenakshim7/Leetcode-daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 ## Sliding Window
 |  |
 | ------- |
@@ -136,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/meenakshim7/Leetcode-daily/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/meenakshim7/Leetcode-daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/meenakshim7/Leetcode-daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -221,4 +224,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
