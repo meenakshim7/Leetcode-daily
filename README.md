@@ -110,6 +110,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0219-contains-duplicate-ii) |
+| [0228-summary-ranges](https://github.com/meenakshim7/Leetcode-daily/tree/master/0228-summary-ranges) |
 | [0287-find-the-duplicate-number](https://github.com/meenakshim7/Leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
