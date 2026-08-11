@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/meenakshim7/Leetcode-daily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/meenakshim7/Leetcode-daily/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/meenakshim7/Leetcode-daily/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/0389-find-the-difference) |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0020-valid-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0022-generate-parentheses) |
+| [0205-isomorphic-strings](https://github.com/meenakshim7/Leetcode-daily/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/meenakshim7/Leetcode-daily/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/meenakshim7/Leetcode-daily/tree/master/0409-longest-palindrome) |
