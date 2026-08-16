@@ -129,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2326-spiral-matrix-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/2326-spiral-matrix-iv) |
+| [3468-find-the-number-of-copy-arrays](https://github.com/meenakshim7/Leetcode-daily/tree/master/3468-find-the-number-of-copy-arrays) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/meenakshim7/Leetcode-daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Dynamic Programming
 |  |
@@ -163,6 +164,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3468-find-the-number-of-copy-arrays](https://github.com/meenakshim7/Leetcode-daily/tree/master/3468-find-the-number-of-copy-arrays) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/meenakshim7/Leetcode-daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/meenakshim7/Leetcode-daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
