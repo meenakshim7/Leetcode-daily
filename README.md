@@ -123,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/meenakshim7/Leetcode-daily/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/meenakshim7/Leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
 | [0704-binary-search](https://github.com/meenakshim7/Leetcode-daily/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
@@ -140,6 +141,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0063-unique-paths-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meenakshim7/Leetcode-daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 ## Sliding Window
@@ -161,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0062-unique-paths](https://github.com/meenakshim7/Leetcode-daily/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
+| [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
