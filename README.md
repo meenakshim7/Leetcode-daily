@@ -118,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/meenakshim7/Leetcode-daily/tree/master/0075-sort-colors) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meenakshim7/Leetcode-daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0164-maximum-gap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0164-maximum-gap) |
@@ -216,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Divide and Conquer
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0215-kth-largest-element-in-an-array) |
@@ -308,4 +310,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0212-word-search-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0212-word-search-ii) |
+## Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
