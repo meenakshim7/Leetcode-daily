@@ -184,6 +184,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
+| [0836-rectangle-overlap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 | [1927-sum-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -370,4 +371,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/meenakshim7/Leetcode-daily/tree/master/0303-range-sum-query-immutable) |
 | [3903-smallest-stable-index-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/3903-smallest-stable-index-i) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
