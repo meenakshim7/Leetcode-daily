@@ -406,4 +406,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0836-rectangle-overlap) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/meenakshim7/Leetcode-daily/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
