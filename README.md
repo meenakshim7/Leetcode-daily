@@ -132,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0164-maximum-gap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0219-contains-duplicate-ii) |
@@ -228,6 +229,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0054-spiral-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0063-unique-paths-ii) |
+| [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0212-word-search-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0733-flood-fill](https://github.com/meenakshim7/Leetcode-daily/tree/master/0733-flood-fill) |
@@ -273,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0112-path-sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/meenakshim7/Leetcode-daily/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -289,6 +292,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0102-binary-tree-level-order-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/meenakshim7/Leetcode-daily/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -299,6 +303,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/meenakshim7/Leetcode-daily/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/meenakshim7/Leetcode-daily/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
