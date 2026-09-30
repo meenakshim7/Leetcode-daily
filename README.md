@@ -145,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
 | [0704-binary-search](https://github.com/meenakshim7/Leetcode-daily/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/meenakshim7/Leetcode-daily/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/meenakshim7/Leetcode-daily/tree/master/0994-rotting-oranges) |
@@ -193,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0155-min-stack](https://github.com/meenakshim7/Leetcode-daily/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/meenakshim7/Leetcode-daily/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Math
 |  |
@@ -424,4 +426,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/meenakshim7/Leetcode-daily/tree/master/0175-combine-two-tables) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
