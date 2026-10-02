@@ -129,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meenakshim7/Leetcode-daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
@@ -247,6 +248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 |  |
 | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/meenakshim7/Leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0704-binary-search](https://github.com/meenakshim7/Leetcode-daily/tree/master/0704-binary-search) |
