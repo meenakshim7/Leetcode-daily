@@ -55,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0409-longest-palindrome](https://github.com/meenakshim7/Leetcode-daily/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/meenakshim7/Leetcode-daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
+| [1021-remove-outermost-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
 | [1446-consecutive-characters](https://github.com/meenakshim7/Leetcode-daily/tree/master/1446-consecutive-characters) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/meenakshim7/Leetcode-daily/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1927-sum-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/1927-sum-game) |
@@ -205,6 +206,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0234-palindrome-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
+| [1021-remove-outermost-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Math
 |  |
@@ -447,4 +449,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0022-generate-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
+| [1021-remove-outermost-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
