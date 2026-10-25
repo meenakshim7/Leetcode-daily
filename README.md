@@ -178,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/meenakshim7/Leetcode-daily/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1254-number-of-closed-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/1254-number-of-closed-islands) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/meenakshim7/Leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/meenakshim7/Leetcode-daily/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -293,6 +294,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
 | [0994-rotting-oranges](https://github.com/meenakshim7/Leetcode-daily/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1254-number-of-closed-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/meenakshim7/Leetcode-daily/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2326-spiral-matrix-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/2326-spiral-matrix-iv) |
@@ -349,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/meenakshim7/Leetcode-daily/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/meenakshim7/Leetcode-daily/tree/master/0733-flood-fill) |
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
+| [1254-number-of-closed-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/1254-number-of-closed-islands) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/meenakshim7/Leetcode-daily/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/meenakshim7/Leetcode-daily/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -369,6 +372,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
 | [0994-rotting-oranges](https://github.com/meenakshim7/Leetcode-daily/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1254-number-of-closed-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/meenakshim7/Leetcode-daily/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/meenakshim7/Leetcode-daily/tree/master/1971-find-if-path-exists-in-graph) |
@@ -378,6 +382,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/meenakshim7/Leetcode-daily/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/meenakshim7/Leetcode-daily/tree/master/0684-redundant-connection) |
+| [1254-number-of-closed-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/meenakshim7/Leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/meenakshim7/Leetcode-daily/tree/master/1971-find-if-path-exists-in-graph) |
