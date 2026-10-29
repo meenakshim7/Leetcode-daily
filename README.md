@@ -60,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0409-longest-palindrome](https://github.com/meenakshim7/Leetcode-daily/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/meenakshim7/Leetcode-daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/meenakshim7/Leetcode-daily/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
 | [1446-consecutive-characters](https://github.com/meenakshim7/Leetcode-daily/tree/master/1446-consecutive-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -106,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0409-longest-palindrome](https://github.com/meenakshim7/Leetcode-daily/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/meenakshim7/Leetcode-daily/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1927-sum-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -242,6 +244,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0234-palindrome-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/meenakshim7/Leetcode-daily/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -518,6 +521,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0022-generate-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/meenakshim7/Leetcode-daily/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Binary Indexed Tree
