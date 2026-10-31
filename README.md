@@ -175,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
+| [0661-image-smoother](https://github.com/meenakshim7/Leetcode-daily/tree/master/0661-image-smoother) |
 | [0704-binary-search](https://github.com/meenakshim7/Leetcode-daily/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/meenakshim7/Leetcode-daily/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
@@ -296,6 +297,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0212-word-search-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0661-image-smoother](https://github.com/meenakshim7/Leetcode-daily/tree/master/0661-image-smoother) |
 | [0733-flood-fill](https://github.com/meenakshim7/Leetcode-daily/tree/master/0733-flood-fill) |
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
 | [0994-rotting-oranges](https://github.com/meenakshim7/Leetcode-daily/tree/master/0994-rotting-oranges) |
