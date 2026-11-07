@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/meenakshim7/Leetcode-daily/tree/master/0127-word-ladder) |
 | [0160-intersection-of-two-linked-lists](https://github.com/meenakshim7/Leetcode-daily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/meenakshim7/Leetcode-daily/tree/master/0205-isomorphic-strings) |
@@ -52,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0020-valid-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0022-generate-parentheses) |
+| [0127-word-ladder](https://github.com/meenakshim7/Leetcode-daily/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/meenakshim7/Leetcode-daily/tree/master/0205-isomorphic-strings) |
 | [0212-word-search-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/meenakshim7/Leetcode-daily/tree/master/0242-valid-anagram) |
@@ -384,6 +386,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0102-binary-tree-level-order-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/meenakshim7/Leetcode-daily/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/meenakshim7/Leetcode-daily/tree/master/0547-number-of-provinces) |
@@ -557,4 +560,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/meenakshim7/Leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/meenakshim7/Leetcode-daily/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
