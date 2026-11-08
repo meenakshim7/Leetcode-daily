@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0127-word-ladder](https://github.com/meenakshim7/Leetcode-daily/tree/master/0127-word-ladder) |
 | [0160-intersection-of-two-linked-lists](https://github.com/meenakshim7/Leetcode-daily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/meenakshim7/Leetcode-daily/tree/master/0169-majority-element) |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/meenakshim7/Leetcode-daily/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/meenakshim7/Leetcode-daily/tree/master/0242-valid-anagram) |
@@ -54,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0022-generate-parentheses) |
 | [0127-word-ladder](https://github.com/meenakshim7/Leetcode-daily/tree/master/0127-word-ladder) |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/meenakshim7/Leetcode-daily/tree/master/0205-isomorphic-strings) |
 | [0212-word-search-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/meenakshim7/Leetcode-daily/tree/master/0242-valid-anagram) |
@@ -79,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
 | [0287-find-the-duplicate-number](https://github.com/meenakshim7/Leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/0389-find-the-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/meenakshim7/Leetcode-daily/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -240,6 +243,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
 | [0219-contains-duplicate-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/meenakshim7/Leetcode-daily/tree/master/0424-longest-repeating-character-replacement) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/meenakshim7/Leetcode-daily/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -564,4 +568,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/meenakshim7/Leetcode-daily/tree/master/0127-word-ladder) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/meenakshim7/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
