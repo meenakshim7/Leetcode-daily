@@ -208,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/meenakshim7/Leetcode-daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2326-spiral-matrix-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/2326-spiral-matrix-iv) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/meenakshim7/Leetcode-daily/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/meenakshim7/Leetcode-daily/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/meenakshim7/Leetcode-daily/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -285,6 +286,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1927-sum-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/meenakshim7/Leetcode-daily/tree/master/2409-count-days-spent-together) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3468-find-the-number-of-copy-arrays](https://github.com/meenakshim7/Leetcode-daily/tree/master/3468-find-the-number-of-copy-arrays) |
