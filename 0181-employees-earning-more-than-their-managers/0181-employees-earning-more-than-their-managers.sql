@@ -1,0 +1,1 @@
+SELECT emp.name as Employee FROM Employee emp, Employee mng WHERE emp.managerId = mng.id AND emp.salary > mng.salary;
