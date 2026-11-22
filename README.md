@@ -568,6 +568,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0183-customers-who-never-order](https://github.com/meenakshim7/Leetcode-daily/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/meenakshim7/Leetcode-daily/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/meenakshim7/Leetcode-daily/tree/master/0197-rising-temperature) |
+| [0511-game-play-analysis-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/0511-game-play-analysis-i) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/meenakshim7/Leetcode-daily/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 ## Monotonic Stack
 |  |
