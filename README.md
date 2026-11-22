@@ -73,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1832-check-if-the-sentence-is-pangram](https://github.com/meenakshim7/Leetcode-daily/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1927-sum-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/1927-sum-game) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/meenakshim7/Leetcode-daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/meenakshim7/Leetcode-daily/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/meenakshim7/Leetcode-daily/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/meenakshim7/Leetcode-daily/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
