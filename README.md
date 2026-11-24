@@ -225,6 +225,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2942-find-words-containing-character](https://github.com/meenakshim7/Leetcode-daily/tree/master/2942-find-words-containing-character) |
 | [3024-type-of-triangle](https://github.com/meenakshim7/Leetcode-daily/tree/master/3024-type-of-triangle) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/meenakshim7/Leetcode-daily/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/meenakshim7/Leetcode-daily/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3468-find-the-number-of-copy-arrays](https://github.com/meenakshim7/Leetcode-daily/tree/master/3468-find-the-number-of-copy-arrays) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/meenakshim7/Leetcode-daily/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/meenakshim7/Leetcode-daily/tree/master/3483-unique-3-digit-even-numbers) |
@@ -265,6 +266,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0424-longest-repeating-character-replacement](https://github.com/meenakshim7/Leetcode-daily/tree/master/0424-longest-repeating-character-replacement) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/meenakshim7/Leetcode-daily/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/meenakshim7/Leetcode-daily/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/meenakshim7/Leetcode-daily/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Stack
 |  |
 | ------- |
@@ -302,6 +304,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3024-type-of-triangle](https://github.com/meenakshim7/Leetcode-daily/tree/master/3024-type-of-triangle) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/meenakshim7/Leetcode-daily/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3468-find-the-number-of-copy-arrays](https://github.com/meenakshim7/Leetcode-daily/tree/master/3468-find-the-number-of-copy-arrays) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/meenakshim7/Leetcode-daily/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/meenakshim7/Leetcode-daily/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -318,6 +321,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0204-count-primes](https://github.com/meenakshim7/Leetcode-daily/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/meenakshim7/Leetcode-daily/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/meenakshim7/Leetcode-daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/meenakshim7/Leetcode-daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Simulation
@@ -499,6 +503,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0204-count-primes](https://github.com/meenakshim7/Leetcode-daily/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/meenakshim7/Leetcode-daily/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/meenakshim7/Leetcode-daily/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/meenakshim7/Leetcode-daily/tree/master/3483-unique-3-digit-even-numbers) |
 | [3886-sum-of-sortable-integers](https://github.com/meenakshim7/Leetcode-daily/tree/master/3886-sum-of-sortable-integers) |
 ## Trie
