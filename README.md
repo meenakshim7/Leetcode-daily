@@ -194,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/meenakshim7/Leetcode-daily/tree/master/0486-predict-the-winner) |
 | [0661-image-smoother](https://github.com/meenakshim7/Leetcode-daily/tree/master/0661-image-smoother) |
+| [0682-baseball-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/meenakshim7/Leetcode-daily/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/meenakshim7/Leetcode-daily/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
@@ -281,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0232-implement-queue-using-stacks](https://github.com/meenakshim7/Leetcode-daily/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/meenakshim7/Leetcode-daily/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
+| [0682-baseball-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/meenakshim7/Leetcode-daily/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/meenakshim7/Leetcode-daily/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
@@ -332,6 +334,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0682-baseball-game) |
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2326-spiral-matrix-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/2326-spiral-matrix-iv) |
