@@ -228,6 +228,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2942-find-words-containing-character](https://github.com/meenakshim7/Leetcode-daily/tree/master/2942-find-words-containing-character) |
 | [3024-type-of-triangle](https://github.com/meenakshim7/Leetcode-daily/tree/master/3024-type-of-triangle) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/meenakshim7/Leetcode-daily/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/meenakshim7/Leetcode-daily/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/meenakshim7/Leetcode-daily/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3468-find-the-number-of-copy-arrays](https://github.com/meenakshim7/Leetcode-daily/tree/master/3468-find-the-number-of-copy-arrays) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/meenakshim7/Leetcode-daily/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -310,6 +311,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3024-type-of-triangle](https://github.com/meenakshim7/Leetcode-daily/tree/master/3024-type-of-triangle) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/meenakshim7/Leetcode-daily/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/meenakshim7/Leetcode-daily/tree/master/3411-maximum-subarray-with-equal-products) |
