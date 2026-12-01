@@ -109,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2974-minimum-number-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/2974-minimum-number-game) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3024-type-of-triangle](https://github.com/meenakshim7/Leetcode-daily/tree/master/3024-type-of-triangle) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -226,6 +227,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/meenakshim7/Leetcode-daily/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2942-find-words-containing-character](https://github.com/meenakshim7/Leetcode-daily/tree/master/2942-find-words-containing-character) |
+| [2974-minimum-number-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/meenakshim7/Leetcode-daily/tree/master/3024-type-of-triangle) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/meenakshim7/Leetcode-daily/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/meenakshim7/Leetcode-daily/tree/master/3232-find-if-digit-game-can-be-won) |
@@ -342,6 +344,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2326-spiral-matrix-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/2326-spiral-matrix-iv) |
+| [2974-minimum-number-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/meenakshim7/Leetcode-daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -464,6 +467,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/meenakshim7/Leetcode-daily/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2974-minimum-number-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/2974-minimum-number-game) |
 ## Graph Theory
 |  |
 | ------- |
