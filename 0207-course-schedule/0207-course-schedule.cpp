@@ -14,7 +14,7 @@ public:
         
             }
         }
-        return cnt;
+        return (cnt == n) ? true : false;
     }
     bool canFinish(int n, vector<vector<int>>& pre) {
         vector<vector<int>> adjmat(n);
@@ -29,7 +29,6 @@ public:
                 q.push(i);
             }
         }
-        int res = bfs(adjmat, n, q, indeg);
-        return (res == n) ? true : false;
+        return bfs(adjmat, n, q, indeg);
     }
 };
