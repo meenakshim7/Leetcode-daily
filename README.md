@@ -434,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0749-contain-virus](https://github.com/meenakshim7/Leetcode-daily/tree/master/0749-contain-virus) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/meenakshim7/Leetcode-daily/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/1254-number-of-closed-islands) |
+| [1462-course-schedule-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/1462-course-schedule-iv) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/meenakshim7/Leetcode-daily/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/meenakshim7/Leetcode-daily/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -460,6 +461,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/meenakshim7/Leetcode-daily/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/meenakshim7/Leetcode-daily/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/meenakshim7/Leetcode-daily/tree/master/1254-number-of-closed-islands) |
+| [1462-course-schedule-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/1462-course-schedule-iv) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/meenakshim7/Leetcode-daily/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/meenakshim7/Leetcode-daily/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/meenakshim7/Leetcode-daily/tree/master/1971-find-if-path-exists-in-graph) |
@@ -491,6 +493,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/meenakshim7/Leetcode-daily/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/meenakshim7/Leetcode-daily/tree/master/0684-redundant-connection) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/meenakshim7/Leetcode-daily/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1462-course-schedule-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/1462-course-schedule-iv) |
 | [1971-find-if-path-exists-in-graph](https://github.com/meenakshim7/Leetcode-daily/tree/master/1971-find-if-path-exists-in-graph) |
 ## Design
 |  |
@@ -682,6 +685,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/meenakshim7/Leetcode-daily/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0210-course-schedule-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/meenakshim7/Leetcode-daily/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1462-course-schedule-iv](https://github.com/meenakshim7/Leetcode-daily/tree/master/1462-course-schedule-iv) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
