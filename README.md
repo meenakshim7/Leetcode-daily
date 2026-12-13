@@ -73,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1446-consecutive-characters](https://github.com/meenakshim7/Leetcode-daily/tree/master/1446-consecutive-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/meenakshim7/Leetcode-daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/meenakshim7/Leetcode-daily/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1844-replace-all-digits-with-characters](https://github.com/meenakshim7/Leetcode-daily/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/meenakshim7/Leetcode-daily/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/meenakshim7/Leetcode-daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
