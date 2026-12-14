@@ -270,6 +270,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/meenakshim7/Leetcode-daily/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/meenakshim7/Leetcode-daily/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0063-unique-paths-ii) |
+| [0096-unique-binary-search-trees](https://github.com/meenakshim7/Leetcode-daily/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meenakshim7/Leetcode-daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
@@ -313,6 +314,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0050-powx-n](https://github.com/meenakshim7/Leetcode-daily/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/meenakshim7/Leetcode-daily/tree/master/0062-unique-paths) |
+| [0096-unique-binary-search-trees](https://github.com/meenakshim7/Leetcode-daily/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/meenakshim7/Leetcode-daily/tree/master/0204-count-primes) |
 | [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
@@ -561,6 +563,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/meenakshim7/Leetcode-daily/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0102-binary-tree-level-order-traversal) |
@@ -578,12 +581,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/meenakshim7/Leetcode-daily/tree/master/0096-unique-binary-search-trees) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/meenakshim7/Leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/meenakshim7/Leetcode-daily/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/meenakshim7/Leetcode-daily/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/meenakshim7/Leetcode-daily/tree/master/0102-binary-tree-level-order-traversal) |
