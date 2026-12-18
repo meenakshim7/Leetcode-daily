@@ -320,6 +320,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0096-unique-binary-search-trees](https://github.com/meenakshim7/Leetcode-daily/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/meenakshim7/Leetcode-daily/tree/master/0204-count-primes) |
+| [0263-ugly-number](https://github.com/meenakshim7/Leetcode-daily/tree/master/0263-ugly-number) |
 | [0396-rotate-function](https://github.com/meenakshim7/Leetcode-daily/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/meenakshim7/Leetcode-daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/meenakshim7/Leetcode-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
