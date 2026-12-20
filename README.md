@@ -38,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0409-longest-palindrome](https://github.com/meenakshim7/Leetcode-daily/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/meenakshim7/Leetcode-daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/meenakshim7/Leetcode-daily/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/meenakshim7/Leetcode-daily/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/meenakshim7/Leetcode-daily/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2301-match-substring-after-replacement](https://github.com/meenakshim7/Leetcode-daily/tree/master/2301-match-substring-after-replacement) |
@@ -331,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0728-self-dividing-numbers](https://github.com/meenakshim7/Leetcode-daily/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/meenakshim7/Leetcode-daily/tree/master/0877-stone-game) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/meenakshim7/Leetcode-daily/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1486-xor-operation-in-an-array](https://github.com/meenakshim7/Leetcode-daily/tree/master/1486-xor-operation-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/meenakshim7/Leetcode-daily/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/meenakshim7/Leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -550,6 +552,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/meenakshim7/Leetcode-daily/tree/master/0164-maximum-gap) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/meenakshim7/Leetcode-daily/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Quickselect
 |  |
 | ------- |
